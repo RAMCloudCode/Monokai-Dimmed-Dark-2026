@@ -1,0 +1,36 @@
+{
+	"name": "theme-monokai-dimmed-dark-2026",
+	"displayName": "Monokai Dimmed Dark 2026",
+	"description": "Theme combining Dark 2026 UI with Monokai Dimmed syntax highlighting and terminal.",
+	"publisher": "RAMCloudCode",
+	"version": "1.0.0",
+	"engines": {
+		"vscode": "^1.50.0"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"id": "Monokai Dimmed Dark 2026",
+				"label": "Monokai Dimmed Dark 2026",
+				"uiTheme": "vs-dark",
+				"path": "./themes/monkdim+dark26.json"
+			}
+		]
+	},
+	"icon": "./screenshot1.png",
+	"galleryBanner": {
+		"color": "#1e1e1e",
+		"theme": "dark"
+	},
+	"screenshots": [
+		{
+		"path": "./screenshot1.png",
+		"label": "Editor View"
+		}
+	],
+	"__metadata": {
+		"installedTimestamp": 1787865939428,
+		"targetPlatform": "undefined",
+		"size": 55211
+	}
+}
