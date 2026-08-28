@@ -4,6 +4,10 @@
 	"description": "Theme combining Dark 2026 UI with Monokai Dimmed syntax highlighting and terminal.",
 	"publisher": "RAMCloudCode",
 	"version": "1.0.0",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/RAMCloudCode/Monokai-Dimmed-Dark-2026"
+	},
 	"engines": {
 		"vscode": "^1.50.0"
 	},
