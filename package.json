@@ -21,17 +21,11 @@
 			}
 		]
 	},
-	"icon": "./screenshot1.png",
+	"icon": "./logo.png",
 	"galleryBanner": {
 		"color": "#1e1e1e",
 		"theme": "dark"
 	},
-	"screenshots": [
-		{
-		"path": "./screenshot1.png",
-		"label": "Editor View"
-		}
-	],
 	"__metadata": {
 		"installedTimestamp": 1787865939428,
 		"targetPlatform": "undefined",
